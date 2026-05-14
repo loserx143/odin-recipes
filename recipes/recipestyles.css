@@ -1,0 +1,24 @@
+body{
+    background-color: rgb(34, 31, 31);
+    color: whitesmoke;
+}
+a{
+    text-decoration: none;
+}
+a:link,a:visited{
+    text-decoration: none;
+    color: orangered;
+}
+a:hover{
+    color: white;
+    text-decoration: none;
+}
+a:active{
+    text-decoration: none;
+    color: orange;
+}
+img {
+    display: block;      /* Required for margin: auto to center the image */
+    margin: 0 auto;      /* Centers horizontally; removes vertical margin */
+    padding: 0;          /* Resets padding to zero (auto is invalid) */
+}
